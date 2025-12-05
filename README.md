@@ -6,9 +6,7 @@
 
 ---
 
-## 📌 Título do Projeto
-
-> Breve linha de destaque ou slogan técnico do projeto.
+## 📌 Processamento de Leite com ISP32
 
 ![status](https://img.shields.io/badge/status-em%20andamento-yellow)
 
@@ -18,16 +16,16 @@
 
 ### 👥 Alunos
 
-* [Integrante 1](https://www.linkedin.com/in/.../)
-* [Integrante 2](https://www.linkedin.com/in/.../)
-* [Integrante 3](https://www.linkedin.com/in/.../)
-* [Integrante 4](https://www.linkedin.com/in/.../)
-* [Integrante 5](https://www.linkedin.com/in/.../)
+* [Diogo Henrique](https://www.linkedin.com/in/diogohrqsc/)
+* [Hiago Tavares](https://www.linkedin.com/in/hiago-tavares-73438b156/)
+* João Carvalho
+* Kaiky Ferreira
+* [José Miguel](https://www.linkedin.com/in/jos%C3%A9-miguel-barcelos-80810a236/)
 
 ### 👔 Docentes e Orientação
 
 * **Orientador(a):** [FRANCISMAR ALVES MARTINS JUNIOR](https://www.linkedin.com/in/francismar-alves-martins-junior-8a320b90/)
-* **Coordenador(a):** [Nome do Coordenador(a)](#)
+* **Coordenador(a):** Guilherme Nogueira
 
 ---
 
@@ -35,42 +33,15 @@
 
 ### 📝 Resumo
 
-> Texto conciso (150–250 palavras) apresentando o contexto, motivação, método utilizado e conclusões.
+> O projeto tem a finalidade de auxiliar no processo de pasteurização em uma empresa do ramo lácteo, o microcontrolador tem a tarefa de medir a temperatura, realizar sinais visuais em casos de temperatura extrema e realizar um HTTP request com informações uteis.
 
 ### 🎯 Palavras‑chave
 
-Ex.: Anomalia, Classificação, Machine Learning, Eficiência Computacional.
-
-### 🕹️ Introdução
-
-* Contextualização e importância do estudo.
-* Problema identificado.
-* Objetivos e escopo.
-
-### ⚡️ Metodologia
-
-* Descrição dos métodos e técnicas aplicadas.
-* Linguagem e Frameworks usados (Ex.: Python, Scikit‑Learn).
-* Etapas do experimento e critérios de avaliação.
-
-### 📊 Resultados e Discussões
-
-* Apresentação dos dados obtidos (tabelas, gráficos).
-* Análises e comparações com trabalhos correlatos.
-
-### 🏁 Conclusões e Trabalhos Futuros
-
-* Resultado final e impacto esperado.
-* Limitações do estudo atual e caminhos para futuras pesquisas.
-
-### 📚 Referências Bibliográficas
-
-> Listagem de artigos, livros e demais fontes citadas (ABNT, APA ou outro padrão requerido).
+Ex.: Microcontroladores, ISP32.
 
 ### ⚡️ Anexos e Links
 
-* Scripts, dataset e demais arquivos de suporte (`src/` e `documents/other/`).
-* Link para vídeo de demonstração no YouTube (se aplicável).
+* [Projeto no WOKWI](https://wokwi.com/projects/441664477201643521).
 
 ---
 
@@ -78,24 +49,8 @@ Ex.: Anomalia, Classificação, Machine Learning, Eficiência Computacional.
 
 ### 📄 Identificação
 
-* Disciplina: Ex.: Engenharia de Software, IA, Banco de Dados
-* Professor(a): [Nome do Professor(a)](#)
-
-### 🎯 Tema e Contextualização
-
-> Breve apresentação do tema abordado e importância para a área de estudo.
-
-### 🗺️ Especificações do Projeto
-
-* **Requisitos Funcionais e Não Funcionais**
-* **Regras de Negócio** ou escopo técnico específico para a área.
-
-### ⚡️ Arquitetura e Stack Utilizado
-
-* **Linguagem de Programação:** Ex.: Java, Python, C#
-* **Framework(s):** Ex.: Spring Boot, Django, React
-* **Banco de Dados:** Ex.: PostgreSQL, MySQL
-* **Bibliotecas e Ferramentas de Suporte:** Ex.: Pandas, Scikit‑Learn, JUnit
+* Disciplina: Arquitetura e Organização de Computadores
+* Professor(a): [FRANCISMAR ALVES MARTINS JUNIOR](https://www.linkedin.com/in/francismar-alves-martins-junior-8a320b90/)
 
 ### 🛠️ Estrutura do Repositório
 
@@ -112,53 +67,9 @@ templatesUNIBRAS/
 ├─ LICENSE
 ├─ README.md
 ```
-
-### ⚡️ Instruções para Build e Execução
-
-Exemplo para ambiente Java + Maven:
-
-```bash
-mvn clean install
-mvn spring-boot:run
-```
-
-Exemplo para ambiente Python:
-
-```bash
-pip install -r requirements.txt
-python app.py
-```
-
 ### 📷 Evidências Visuais
 
-> Adição de capturas de tela e vídeos para demonstrar:
-
-* Resultado de operações no Banco de Dados.
-* Testes automatizados e relatório de cobertura.
-* Output e interface gráfica do sistema.
-
-Ex.:
-![Exemplo de Resultado Final](assets/screenshot.png)
-
-👉 [Assista à Demonstração do Sistema no YouTube](https://www.youtube.com/watch?v=EXEMPLO)
-
----
-
-## ⚡️ Critérios de Avaliação (Ex. Disciplinas Específicas)
-
-* Qualidade e clareza do código-fonte.
-* Adequação às normas e padrões de projeto.
-* Resultado final (usabilidade e eficiência técnica).
-
----
-
-## 📅 Histórico de Versões
-
-* **v0.5.0** - DD/MM/AAAA — Descrição técnica das mudanças implementadas.
-* **v0.4.0** - DD/MM/AAAA — Melhorias e refatorações para otimização de performance.
-* **v0.3.0** - DD/MM/AAAA — Adição de novas funcionalidades e integração de APIs.
-* **v0.2.0** - DD/MM/AAAA — Correções e ajuste de estrutura de dados.
-* **v0.1.0** - DD/MM/AAAA — Lançamento inicial e estrutura básica do projeto.
+![Exemplo de Resultado Final](assets/printsceenwokwi.png)
 
 ---
 
